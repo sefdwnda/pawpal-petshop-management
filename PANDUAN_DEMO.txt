@@ -1,0 +1,25 @@
+PANDUAN DEMO PRESENTASI — PAWPAL PETSHOP
+
+LOGIN
+- Username: admin
+- Password: admin123
+- Pilih tombol Daftar untuk membuat akun baru.
+
+ALUR DEMO YANG DISARANKAN
+1. Login.
+2. Dashboard: jelaskan ringkasan toko dan peringatan stok.
+3. Data Pemilik: klik + Tambah Pemilik, isi nama, HP, email, alamat, lalu OK.
+4. Data Hewan: klik + Tambah Hewan, isi identitas dan pilih pemilik.
+5. Produk & Stok: klik + Tambah Produk; isi nama, kategori, harga, stok, dan batas minimum.
+6. Jadwal Reservasi: klik + Buat Reservasi, pilih hewan (pemilik terisi otomatis), jenis layanan, tanggal. Klik Tandai Selesai bila layanan sudah dikerjakan.
+7. Catatan Perawatan: catat jenis perawatan dan tanggal berikutnya.
+8. Transaksi / Kasir: tab Produk -> pilih produk, Tambah ke Keranjang. Tab Reservasi & Layanan -> klik dua kali jadwal reservasi (atau pilih lalu Tambah Reservasi ke Keranjang) (member terisi otomatis bila pemilik adalah member). Jika pemilik belum member, klik + Member Baru (data terisi otomatis) atau biarkan Tanpa member. Pilih metode pembayaran, lalu Simpan Transaksi. Stok berkurang, poin bertambah, reservasi jadi Lunas otomatis.
+9. Pembayaran dan Riwayat Transaksi: perlihatkan metode, status, total, dan tanggal transaksi.
+10. Member & Poin: tunjukkan poin yang bertambah setelah transaksi.
+11. Reward: pilih hadiah, pilih member, dan tukarkan bila poin cukup.
+
+CATATAN INPUT
+- Harga, jumlah, stok, dan batas minimum harus angka positif atau nol sesuai kolomnya.
+- Tanggal layanan/perawatan memakai format YYYY-MM-DD, contoh 2026-10-25.
+- Nomor HP member harus unik jika diisi.
+- Data contoh bisa diedit atau dihapus saat demonstrasi.
